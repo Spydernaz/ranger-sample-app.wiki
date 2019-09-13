@@ -1,5 +1,3 @@
-Welcome to the ranger-sample-app wiki!
-
 # Concept #
 
 Extend Apache Ranger to support Policy Management of Web Services off the Hadoop Ecosystem.
