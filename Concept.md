@@ -1,4 +1,3 @@
-# Concept #
 
 Extend Apache Ranger to support Policy Management of Web Services off the Hadoop Ecosystem.
 
