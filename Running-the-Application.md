@@ -36,7 +36,10 @@ To follow along and test the features in this repo you will need the following:
 3. Create the new HTTPService interface `curl -u admin:passw0rd -X POST -H "Accept: application/json" -H "Content-Type: application/json" --data @./docker/http_plugin/service_def_http.json http://localhost:6080/service/plugins/definitions`
 4. Add a new httpservice instance (click the plus on the ranger http service)
 5. If you are using the default application, then the name should be `helloworldapp`
-
+6. Enter a URL (won't matter at the moment, open issue #9)
+7. Add the service
+8. Add a test policy by clicking the helloworldapp service
+9. 
 
 
 ###
