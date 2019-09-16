@@ -31,6 +31,13 @@ To follow along and test the features in this repo you will need the following:
 
 ##### Part 2. - Create a Test Policy in Ranger and Test #####
 
+> The current demo has a hardcoded policy implemented for the `/hello` route. 
+> To test, run the following command:
+> ```sh
+> curl localhost:8080/hello
+> ```
+> You should receive the following message `Unauthorized: 403!` but after the following steps, you should be able to configure a policy such that the response will be `Hello World!`
+
 1. Go to [ranger-admin](http://localhost:6080)
 2. Login to the UI `admin`:`passw0rd`
 3. Create the new HTTPService interface `curl -u admin:passw0rd -X POST -H "Accept: application/json" -H "Content-Type: application/json" --data @./docker/http_plugin/service_def_http.json http://localhost:6080/service/plugins/definitions`
@@ -38,9 +45,13 @@ To follow along and test the features in this repo you will need the following:
 5. If you are using the default application, then the name should be `helloworldapp`
 6. Enter a URL (won't matter at the moment, open issue #9)
 7. Add the service
-8. Add a test policy by clicking the helloworldapp service
-9. 
+8. Add a test policy by clicking the helloworldapp service > Add a Policy
+9. Enter a Policy Name for the policy and use the HTTP Path **/hello**
+10. Configure the user to be **Admin** and have the permission **get** and save the policy
+11. Run `curl localhost:8080/hello`. You should get the response `Hello World!`
 
 
-###
 
+### Compile form Source - Example ###
+
+// TODO
