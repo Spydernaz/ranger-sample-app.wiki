@@ -1,7 +1,6 @@
 
 Extend Apache Ranger to support Policy Management of Web Services off the Hadoop Ecosystem.
 
-
 ## What is Apache Ranger ##
 
 [Apache Ranger](http://ranger.apache.org/) is a framework to enable, monitor and manage comprehensive data security across the Hadoop platform. It provides a single point to manage the authorization in the environment. This centralisation is important as disparate management policies can lead to an ambiguous security landscape and mismanagement of access policies.
